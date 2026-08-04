@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gris">
+
+    <!-- Contenedor desplazable para el contenido -->
+    <ScrollView
+        android:id="@+id/scrollContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnHome">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Título -->
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="51dp"
+                android:layout_height="48dp"
+                app:srcCompat="@drawable/logo" />
+
+            <TextView
+                android:id="@+id/txtTituloLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Iniciar sesión"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:textColor="@color/azul_petroleo"
+                android:layout_gravity="center"
+                android:paddingBottom="16dp" />
+
+            <!-- Campo correo -->
+
+            <!-- Campo contraseña -->
+            <EditText
+                android:id="@+id/edtCorreo"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/azul_cielo"
+                android:hint="ejemplo@correo.com"
+                android:inputType="textEmailAddress"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColor="@color/azul_petroleo" />
+
+            <EditText
+                android:id="@+id/edtContrasena"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Ingresa tu contraseña"
+                android:inputType="textPassword"
+                android:backgroundTint="@color/azul_cielo"
+                android:textColor="@color/azul_petroleo"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginTop="16dp" />
+
+            <!-- Checkbox recordar usuario -->
+            <CheckBox
+                android:id="@+id/chkRecordar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recordar usuario"
+                android:textColor="@color/azul_oscuro"
+                android:layout_marginTop="12dp" />
+
+            <!-- Botón iniciar sesión -->
+            <Button
+                android:id="@+id/btnIniciarSesion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Iniciar sesión"
+                android:backgroundTint="@color/azul_petroleo"
+                android:textColor="@color/blanco"
+                android:layout_marginTop="16dp" />
+
+            <!-- Texto registrarse -->
+            <TextView
+                android:id="@+id/txtRegistrate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¿No tienes una cuenta? Regístrate"
+                android:textColor="@color/azul_cielo"
+                android:textSize="14sp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginTop="12dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Botón casita fijo abajo y centrado -->
+    <ImageButton
+        android:id="@+id/btnHome"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_home"
+        app:tint="@color/azul_petroleo"
+        android:contentDescription="Ir a Inicio"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="16dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

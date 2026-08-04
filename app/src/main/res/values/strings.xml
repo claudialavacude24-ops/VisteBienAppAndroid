@@ -1,0 +1,15 @@
+<resources>
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">My Application</string>
+
+    <!-- Opciones para el Spinner de categorías -->
+    <string-array name="categorias">
+        <item>Vestidos</item>
+        <item>Camisas y camisetas</item>
+        <item>Ropa deportiva</item>
+        <item>Accesorios</item>
+        <item>Maquillaje</item>
+        <item>Pantalones</item>
+        <item>Sacos y Chaquetas</item>
+    </string-array>
+</resources>

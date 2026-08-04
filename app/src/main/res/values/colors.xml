@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul_petroleo">#0D2C4A</color>
+    <color name="azul_oscuro">#1C3F5D</color>
+    <color name="azul_cielo">#5DA9E9</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris">#EDE9E6</color>
+    <color name="verde">#4CAF50</color>
+    <color name="naranja_claro">#FF9800</color>
+</resources>
